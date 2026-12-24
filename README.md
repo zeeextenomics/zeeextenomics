@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Zee 👋
 
-<!--
-**zeeextenomics/zeeextenomics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Agricultural Economics & Extension 🌾 | Farm data, farmer training & agribusiness decisions | Nigeria
 
-Here are some ideas to get you started:
+I work at the intersection of agricultural economics and extension, turning research and farm data into practical decisions for farmers.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I do
+- 📊 Agricultural economics & farm data analysis
+- 🌱 Extension & farmer training
+- 💼 Agribusiness decisions & advisory
+
+### Currently learning
+- Data analysis for agriculture
+- Building agtech tools on GitHub
+
+📍 Abuja, Nigeria
